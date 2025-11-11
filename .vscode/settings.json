@@ -1,0 +1,32 @@
+{
+    "typescript.autoClosingTags": true,
+    "files.autoSave": "afterDelay",
+    "files.autoSaveDelay": 5000,
+    "files.exclude": {
+        "**/.git": true,
+        "**/.svn": true,
+        "**/.hg": true,
+        "**/.DS_Store": true,
+        "**/Thumbs.db": true,
+        "**/node_modules": true,
+        "**/vercel":true,
+        "**/expo":true,
+        "**/.next": true
+    },
+    "files.autoGuessEncoding": false,
+    "tailwindCSS.classAttributes": [
+        "class",
+        "className",
+        "ngClass",
+        "class:list"
+    ],
+    "tailwindCSS.validate": true,
+    "editor.acceptSuggestionOnEnter": "smart",
+    "editor.autoClosingBrackets": "beforeWhitespace",
+    "editor.autoIndent": "full",
+    "editor.cursorStyle": "line-thin",
+    "files.defaultLanguage": "typescriptreact",
+    "prettier.enable": true,
+    "editor.formatOnPaste": true,
+    "editor.formatOnSave": true
+}
